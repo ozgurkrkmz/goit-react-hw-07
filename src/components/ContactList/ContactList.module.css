@@ -1,0 +1,55 @@
+.contactList {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contactItem {
+  padding: 10px 14px;
+  border: 2px solid #00f7ff;
+  border-radius: 8px;
+  background: transparent;
+  color: #e0eaff;
+  font-size: 16px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  margin-right: auto;
+  transition: all 0.3s ease;
+  box-shadow: 
+    0 0 4px #00f7ff,
+    inset 0 0 4px #00f7ff;
+}
+
+.contactItem:hover {
+  background: #00f7ff20;
+  color: #00f7ff;
+  box-shadow: 
+    0 0 10px #00f7ff,
+    0 0 20px #00f7ff,
+    inset 0 0 6px #00f7ff;
+  border-color: #00e1ff;
+}
+
+.deleteButton {
+  border: 2px solid #00f7ff;
+  border-radius: 6px;
+  background: transparent;
+  color: #e0eaff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 4px 10px;
+}
+
+.deleteButton:hover {
+  background: #00f7ff20;
+  color: #00f7ff;
+  box-shadow: 
+    0 0 8px #00f7ff,
+    inset 0 0 6px #00f7ff;
+  border-color: #00e1ff;
+}
